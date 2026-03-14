@@ -55,7 +55,7 @@
     "@rnr/utils": "workspace:*",
     "@types/react": "~18.2.79",
     "@types/react-dom": "^18.2.19",
-    "astro": "^4.4.9",
+    "astro": "^5.15.9",
     "class-variance-authority": "^0.7.0",
     "clsx": "^2.1.0",
     "lucide-react": "^0.334.0",
